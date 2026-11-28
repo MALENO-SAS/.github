@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/MALENO-SAS/.github/main/profile/banner.png" alt="MALENO: logo arcade sobre un atardecer synthwave con sol a rayas y cuadrícula neón. Crea, juega, innova." width="100%">
+  <img src="https://raw.githubusercontent.com/MALENO-SAS/.github/main/profile/banner.gif" alt="MALENO: logo arcade sobre un atardecer synthwave animado con sol a rayas y cuadrícula neón. Crea, juega, innova." width="100%">
 </p>
 
 <p align="center">
