@@ -14,7 +14,7 @@
 **Un juego de estrategia en tiempo real con pausa** (nombre por anunciar).
 Juegas como una plaga biológica que invade planetas colonizados por la humanidad: repartes biomasa, creas tropas en incubadoras, las sacrificas cuando hace falta y consumes el planeta antes de que te expulsen.
 
-| | |
+| Ficha | Detalle |
 |---|---|
 | Motor | Godot 4.5 · GDScript |
 | Plataforma | PC |
